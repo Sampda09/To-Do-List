@@ -1,0 +1,45 @@
+body {
+  background-color: lavender;
+  color: darkcyan;
+  justify-items: center
+  ;
+}
+#container {
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  
+  border: solid cornflowerblue ;
+  border-radius: 10px;
+  height: auto;
+  width: 600px;
+  justify-items: center;
+
+}
+#btn {
+  color: blue;
+  border: solid rgb(68, 153, 190);
+  border-radius: 5px;
+}
+#inputtask{
+    border: double rgb(68,153,190);
+    border-radius: 5px;
+    margin-bottom: 20px;
+
+}
+.buttonDesign{
+  color: blue;
+  border: solid rgb(68, 153, 190);
+  border-radius: 5px;
+  margin-left: 5px;
+}
+
